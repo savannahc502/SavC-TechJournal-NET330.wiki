@@ -3,6 +3,9 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
 
 ## Week 1: IP Review
 
+[[Simple Hardware Lab]]
+* Basic routing between two kali machines, a router, and two switches
+
 https://opensource.com/article/18/10/common-network-ports
 
 https://community.cisco.com/t5/vpn/how-do-you-send-a-quot-break-quot-on-putty-to-a-cisco-2600/td-p/1857874
