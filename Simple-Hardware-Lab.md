@@ -20,16 +20,20 @@ Notes were borrowed from Lab Partner [Hannelore Sanokklis](https://github.com/Hs
 ### Use Ethernet Cables to Connect Hardware
 * Use ethernet ports on the 1841 (and not the serial ports)
 
+***
+
 ### Console into the Router 1841 using a USB Console Cable
 * Plug the serial console cable (light blue) into USB port on a workstation
 * Open Device Manager to see what COM port it is using: 
 
 ![image](https://github.com/user-attachments/assets/88a8a67e-45c4-4c13-8611-f6e1b5c7cb05)
-> COM: Communications port, a hardware interface on a computer that allows user to conenct external devices and transfer data. Even though USB is a serial port and cable, PuTTY calls USB COM ports 
+> COM: Communications port, a hardware interface on a computer that allows user to conenct external devices and transfer data. 
+> > Even though USB is a serial port and cable, PuTTY calls USB COM ports 
+
+***
 
 ### Putty Configuration
-* Power on the Router
-* Open Putty on the workstaion
+Power on the Router. Open Putty on the workstaion. 
 
 Under Connection, go to Serial and enter the following: 
 * Serial Line to Connect: _COM port from Step 2_
@@ -40,7 +44,8 @@ Under Connection, go to Serial and enter the following:
 * Flow control: None
 
 Under Session, select serial and change the COM port to the # from step 2
-* Click Open - hit Enter and you have access
+
+Click Open - hit Enter and you have access
 
 > [!TIP]
 > If need be, use `CTRL+Break` to interrupt Router boot up.
@@ -85,6 +90,7 @@ Under Session, select serial and change the COM port to the # from step 2
 > 
 > </details>
 
+***
 
 ### IP Configurations on Router
 ![image](https://github.com/user-attachments/assets/809a7f2c-29bf-4b3d-b15a-bdbda8aee9bb)
@@ -104,13 +110,16 @@ exit
 end
 ```
 
+***
 
 ### IP Configurations on Kali Machines
 Utilize `Nmtui` to configure IP settings on both Kali machines. Make sure that the IP addresses match up to those set up on the router interfaces. An example on the Foster Kali machine:
 
-![IMG-8337](https://github.com/user-attachments/assets/92dc5c2f-a687-4aa6-b6ab-8333289be05c)
+![image](https://github.com/user-attachments/assets/5363805f-8d68-4813-8d65-e9c82a39debd)
 * Run `sudo systemctl restart network`
 * Use `ip a` and `ipconfig` to check that changes have been saved.
+
+***
 
 ### Pinging Proof
 Once the Kali machines have been configured, they should be able to ping one another (via IP address only since we do not have a DNS setup). 
