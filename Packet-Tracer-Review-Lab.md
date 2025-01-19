@@ -34,3 +34,6 @@ In order to analyze traffic on a simple packet in packet tracer, follow the step
 
 ![image](https://github.com/user-attachments/assets/d22862a7-f93f-494d-a874-0a1da2873d0c)
 `copy running-config startup-config`
+* This command is used to save the current configuration on the router (which is stored in RAM) to the non-volatile RAM (NVRAM).
+  * The running configuration is the configuration file the system is currently using. It is temporary and stored in RAM, aka flash memory 
+  * The startup configuration is saved in a non-volatile state. 
