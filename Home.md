@@ -4,3 +4,7 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
 ## Week 1: IP Review
 
 [[Simple Hardware Lab]]
+
+[[Packet Tracer Review Lab]]
+
+## Week 2: VLSM 
