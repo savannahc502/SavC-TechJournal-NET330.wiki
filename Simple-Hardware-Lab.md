@@ -14,6 +14,19 @@ The goal of this lab was to build a physical replica of the network diagram belo
 * The router was connected to a Windows machine using a USB console cable, and configured using Putty (see the light purple cable). 
 * The Foster Laptop and Kali Server were imitated using USB Kali Boots on our workstations (not depicted above). 
 
+> [!TIP]
+> <details>
+>   <summary>Booting Classroom Workstations to Kali Linux USBs</summary>
+>   <ol>
+>     <li>Plug the USB Thumbdrive into the powered off workstation</li>
+>     <li>Hit the F10 key during the NUC Splash Screen</li>
+>     <li>From the Boot Menu – Select UEFI Vendor Product Code 2</li>
+>     <li>Select “Live System (amd64)” (first option) from the menu</li>
+>     <li>That will take you into a Live Kali Linux desktop</li>
+>   </ol>
+> </details>
+
+
 # Setup Steps and Notes
 Notes were borrowed from Lab Partner [Hannelore Sanokklis](https://github.com/Hsanokklis/2024-2025-Tech-Journal/wiki/Lab-1.1-Simple-Network-Hardware-Lab#connections). 
 
@@ -110,6 +123,17 @@ exit
 end
 ```
 
+> [!TIP]
+> <details>
+>  <summary>Practice Saving Router Config</summary>
+>  <ol>
+>    <li>Go back to Real-Time mode (clock)</li>
+>    <li>From Router: Config Tab: Save NVRAM</li>
+>    <li>Power Off Router - use power button</li>
+>    <li>Power back on - Check router config to make sure Interface IP's are still there</li>
+>  </ol>
+> ## </details>
+
 ***
 
 ### IP Configurations on Kali Machines
@@ -134,3 +158,5 @@ Once the Kali machines have been configured, they should be able to ping one ano
 * Foster Server was able to successfully ping:
   * Foster default gateway (192.168.3.1)
   * Skiff Server (192.168.1.2)
+
+***
