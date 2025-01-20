@@ -7,8 +7,13 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
 
 [[Packet Tracer Review Lab]]
 
-Further Reading:
-* [IPv6](https://www.catchpoint.com/benefits-of-ipv6)
-* [Network ID and Host ID Calculation](https://youtu.be/q0J9PZx3Xec?si=2dwG7Ypi78B94XLL)
+<details>
+   <summary>Further Reading</summary>
+   <ul>
+     <li><a href="https://www.catchpoint.com/benefits-of-ipv6">IPv6</a></li>
+     <li><a href="https://youtu.be/q0J9PZx3Xec?si=2dwG7Ypi78B94XLL">Network ID and Host ID Calculation</a></li>
+   </ul>
+</details>
+
 
 ## Week 2: VLSM 
