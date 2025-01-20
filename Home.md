@@ -8,6 +8,14 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
 [[Packet Tracer Review Lab]]
 
 <details>
+   <summary>Previous IP Documentation</summary>
+   <ul>
+     <li><a href="https://github.com/savannahc502/SavC-TechJournal-FirstYear/wiki/NET-150_SP23#week-6-ip-addressing">NET150 IP Addressing</a></li>
+     <li><a href="https://github.com/savannahc502/SavC-TechJournal-NET215/wiki/Week-5-Preview%3A-Subnet-Masks-and-IP-Intro">NET215 Subnet Masks, IP Intro, and BitWise</a></li>
+   </ul>
+</details>
+
+<details>
    <summary>Further Reading</summary>
    <ul>
      <li><a href="https://www.catchpoint.com/benefits-of-ipv6">IPv6</a></li>
