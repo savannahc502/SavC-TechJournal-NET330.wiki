@@ -13,12 +13,11 @@ Below is the subnetting table I created for this hypothetical school, ordered by
 | 140 | StuLab2 | 35 | 10.9.12.64/26 | 255.255.255.192 | 10.9.12.65/26 |
 
 # Networking in Packet Tracer
-Building the subnetted enterprise above in Packet Tracer. The starter file looked like the below: 
-
-![{056B7172-96B7-4BD4-8C38-E2AA6895F3F2}](https://github.com/user-attachments/assets/94f15ba6-9c43-4ca4-84d5-075efed9d7a1)
+Building the subnetted enterprise above in Packet Tracer. 
 
 ## Edge Switch Configurations
 
+### VLAN Assignments
 Add the 100 FacStaff and 110 Student VLANs to all Edge Switch's VLAN Database
 ```
 east-ew-01>enable
@@ -44,3 +43,39 @@ west-esw-02#configure terminal
 west-esw-02 (config)# vlan 140
 west-esw-02 (config-vlan)# name StuLab2
 ```
+
+### VLAN Port Assignments
+
+Useful Commands:
+```
+(config)interface range FastEthernet 0/x-y (let's you configure multiple ports at one time)
+(config-if-range)switchport access vlan x (defines the vlan for all ports in the range)
+```
+
+Goals:
+* All edge switches assigned VLAN 100 (FacStaff) on ports 4-12 
+* All edge switches assigned VLAN 110 (Student) on ports 13-20
+* East-Edge-02 assigned VLAN 130 (Lab1) on ports 21-24
+* West-Edge-02 assigned VLAN 140 (Lab2) on ports 21-24
+
+Example on East-Edge-02
+```
+east-esw-02>enable
+east-ew-01#configure terminal
+east-esw-02 (config)# interface range FastEthernet0/4-12
+east-esw-02 (config-if-range)# switchport access vlan 100
+east-esw-02 (config-if-range)# exit
+east-esw-02 (config)# interface range FastEthernet0/13-20
+east-esw-02 (config-if-range)# switchport access vlan 110
+east-esw-02 (config-if-range)# exit
+east-esw-02 (config)# interface range FastEthernet0/21-24
+east-esw-02 (config-if-range)# switchport access vlan 130
+east-esw-02 (config-if-range)# exit
+```
+
+### VLAN End Device Configurations
+
+Goals:
+* Assign FacStaff PC's IP's from VLAN 100 (make sure netmask and gateway are correct)
+* Assign Student PC's IP's from VLAN 110
+* Assign Lab PC's appropriate IP's
