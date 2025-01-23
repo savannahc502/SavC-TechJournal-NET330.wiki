@@ -25,3 +25,17 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
 
 
 ## Week 2: VLSM 
+
+[[Subnet Design Lab]]
+
+<details>
+   <summary>Helpful Resources</summary>
+   <ul>
+     <li><a href="https://subnettingpractice.com/vlsm.html">VLSM Calculator</a></li>
+     <li><a href="https://github.com/savannahc502/SavC-TechJournal-NET215/wiki/Week-6-Preview%3A-Subnetting-and-VLSM#week-6-preview-quiz-notes">NET215 VLSM Subnetting Notes</a></li>
+     <li><a href="https://github.com/savannahc502/SavC-TechJournal-NET215/wiki/Week-11-Preview%3A-DNS-and-VLANS#vlan-intro-video">NET215 VLAN Definition Notes</a></li>
+     <li><a href="https://github.com/savannahc502/SavC-TechJournal-NET215/wiki/LAB-11.3%3A-VLANS-in-Packet-Tracer">NET215 Previous VLAN Lab</a></li>
+     <li><a href="https://github.com/user-attachments/files/18522764/Correct-VLSM-Table.1.pdf">VLSM Table PDF</a></li>
+   </ul>
+</details>
+
