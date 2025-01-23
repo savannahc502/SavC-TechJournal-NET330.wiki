@@ -37,6 +37,17 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
 </details>
 
 <details>
+   <summary>Cisco Switch and Router Commands</summary>
+   <ul>
+     <li><a href="https://drive.google.com/file/d/1rZoL_F4O5Xmn59xCZ8Sx6pgPLSQxgXrt/view?usp=drive_link">Basic Router Commands</a></li>
+     <li><a href="https://drive.google.com/file/d/1iRKOnYIbI-3LcnKvQCfU68Q3zzD2Wd-C/view?usp=drive_link">Basic Switch Commands</a></li>
+     <li><a href="https://drive.google.com/file/d/18dpfwEmPlKUSa_sQ8S7U2vthfhWhbcvr/view?usp=drive_link">Advanced Routing Commands</a></li>
+     <li><a href="https://drive.google.com/file/d/18KZczHR3DtuByTUySCffUZ4xQZ049gT1/view?usp=drive_link">Class A Addresses</a></li>
+   </ul>
+</details>
+
+
+<details>
    <summary>Previous Documentation</summary>
    <ul>
      <li><a href="https://github.com/savannahc502/SavC-TechJournal-NET215/wiki/Week-6-Preview%3A-Subnetting-and-VLSM#week-6-preview-quiz-notes">NET215 VLSM Subnetting Notes</a></li>
