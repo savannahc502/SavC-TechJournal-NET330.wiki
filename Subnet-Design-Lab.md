@@ -3,7 +3,7 @@
 Below is the subnetting table I created for this hypothetical school, ordered by hosts needed. The starting network address is 10.9.0.0/16. Provided to me was the VLAN number, VLAN Name, and hosts needed. 
 
 | VLAN | VLAN_NAME | Hosts Needed | Network | Netmask | Router Address | 
-| -------- | --------------- | ---- | --------------- | -------------- | 
+| ---- | --------- | ------------ | ------- | ------- | -------------- |
 | 200 | StuWireless | 900 | 10.9.0.0/22 | 255.255.252.0 | 10.9.0.1/22 |
 | 210 | FSWireless | 650 | 10.9.4.0/22 | 255.255.252.0 | 10.9.4.1/22 |
 | 110 | Student | 450 | 10.9.8.0/23 | 255.255.254.0 | 10.9.8.1/23 |
