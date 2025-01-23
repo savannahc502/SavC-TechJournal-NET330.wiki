@@ -11,3 +11,11 @@ Below is the subnetting table I created for this hypothetical school, ordered by
 | 100 | FacStaff | 200 | 10.9.11.0/24 | 255.255.255.0 | 10.9.11.1/24 |
 | 130 | StuLab 1 | 35 | 10.9.12.0/26 | 255.255.255.192 | 10.9.12.1/26 |
 | 140 | StuLab 2 | 35 | 10.9.12.64/26 | 255.255.255.192 | 10.9.12.65/26 |
+
+# Networking in Packet Tracer
+Building the subnetted enterprise above in Packet Tracer. The starter file looked like the below: 
+
+![{056B7172-96B7-4BD4-8C38-E2AA6895F3F2}](https://github.com/user-attachments/assets/94f15ba6-9c43-4ca4-84d5-075efed9d7a1)
+
+
+
