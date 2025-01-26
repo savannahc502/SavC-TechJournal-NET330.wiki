@@ -80,3 +80,13 @@ To Do:
 * Assign Student PC's IP's from VLAN 110
 * Assign Lab PC's appropriate IP's
 * Connect devices with Copper to appropriate ports
+  - End Devices should be connected to a Fa/0 port that was programmed to match their VLAN
+    - Look to the subnetting table for help
+
+![image](https://github.com/user-attachments/assets/c70816db-eb90-48c6-944b-ceb0eeb20249)
+
+Verification that Step 1 is complete:
+* Ping devices on same vlan and same switch
+* Not able to ping different vlans or different switch
+
+### Configure Trunking
