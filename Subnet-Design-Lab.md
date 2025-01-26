@@ -90,9 +90,35 @@ Verification that Step 1 is complete:
 * Not able to ping different vlans or different switch
 
 ### Configure Trunking
-1. Configure trunk ports for Core switches
-* Add vlans 100, 110, 130, and 140 to the vlan database on Core Switches
-* Configure FastEthernet 0/1 and 0/2 as trunk ports for the appropriate vlans
+1. Configure [trunk ports](https://github.com/savannahc502/SavC-TechJournal-NET215/wiki/Week-11-Preview%3A-DNS-and-VLANS#configuring-vlans-video) for Core switches
+   * Add vlans 100, 110, 130, and 140 to the vlan database on Core Switches
+   * Configure FastEthernet 0/1 and 0/2 as trunk ports for the appropriate vlans
+
+```
+east-csw-01>enable
+east-csw-01#configure terminal
+east-csw-01 (config)#vlan 100
+east-csw-01 (config-vlan)#name FacStaff
+east-csw-01 (config-vlan)#vlan 110
+east-csw-01 (config-vlan)#name Student
+east-csw-01 (config-vlan)#vlan 130
+east-csw-01 (config-vlan)#name StuLab1
+east-csw-01 (config-vlan)#vlan 140
+east-csw-01 (config-vlan)#name StuLab2
+east-csw-01 (config-vlan)#end
+```
+
+```
+east-csw-01#configure terminal
+east-csw-01 (config)#interface FastEthernet0/1
+east-csw-01 (config-if)#switchport trunk encapsulation dot1q
+east-csw-01 (config-if)#switchport mode trunk
+east-csw-01 (config-if)#switchport trunk allowed vlan add 100
+east-csw-01 (config-if)#switchport trunk allowed vlan add 110
+east-csw-01 (config-if)#switchport trunk allowed vlan add 130
+east-csw-01 (config-if)#switchport trunk allowed vlan add 140
+```
+
 
 2. Configure trunk ports for Edge switches
-* Configure FastEthernet 0/1 as trunk port for the appropriate vlans
+   * Configure FastEthernet 0/1 as trunk port for the appropriate vlans
