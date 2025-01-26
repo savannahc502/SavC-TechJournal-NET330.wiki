@@ -1,4 +1,4 @@
-# Designing a Network for a School
+# Subnetting Table
 
 Below is the subnetting table I created for this hypothetical school, ordered by hosts needed. The starting network address is 10.9.0.0/16. Provided to me was the VLAN number, VLAN Name, and hosts needed. 
 
@@ -15,9 +15,7 @@ Below is the subnetting table I created for this hypothetical school, ordered by
 # Networking in Packet Tracer
 Building the subnetted enterprise above in Packet Tracer. 
 
-## Edge Switch Configurations
-
-### VLAN Assignments
+## VLAN Assignments on Edge Switches
 Add the 100 FacStaff and 110 Student VLANs to all Edge Switch's VLAN Database
 ```
 east-ew-01>enable
@@ -44,7 +42,7 @@ west-esw-02 (config)# vlan 140
 west-esw-02 (config-vlan)# name StuLab2
 ```
 
-### VLAN Port Assignments
+## VLAN Port Assignments
 
 Useful Commands:
 ```
@@ -73,7 +71,7 @@ east-esw-02 (config-if-range)# switchport access vlan 130
 east-esw-02 (config-if-range)# exit
 ```
 
-### VLAN End Device Configurations
+## VLAN End Device Configurations
 
 To Do:
 * Assign FacStaff PC's IP's from VLAN 100 (make sure netmask and gateway are correct)
@@ -89,7 +87,7 @@ Verification that Step 1 is complete:
 * Ping devices on same vlan and same switch
 * Not able to ping different vlans or different switch
 
-### Configure Trunking
+## Configure Trunking
 1. Configure [trunk ports](https://github.com/savannahc502/SavC-TechJournal-NET215/wiki/Week-11-Preview%3A-DNS-and-VLANS#configuring-vlans-video) for Core switches
    * Add vlans 100, 110, 130, and 140 to the vlan database on Core Switches
    * Configure FastEthernet 0/1 and 0/2 as trunk ports for the appropriate vlans
@@ -134,7 +132,25 @@ east-ew-01 (config-if)#switchport trunk allowed vlan add 130
 east-ew-01 (config-if)#switchport trunk allowed vlan add 140
 ```
 
-### Connect Edge Switches to Core
+## Connect Edge Switches to Core
 Create Cross-over cable connection between edge switch and core switch trunk ports
 * Verification: You should now be able to ping between two systems on the same VLAN on different switches
   * Still WILL NOT be able to ping from one VLAN to a completely different VLAN though! 
+
+![image](https://github.com/user-attachments/assets/29f9656c-075c-481c-8e9f-d583ee165576)
+
+
+## Enable Routing 
+The Core Switches are multi-layer and can route. We will use the EAST-Core Switch as the Router. 
+1. Enable routing on the East-Core Switch
+2. Assign the router (default gateway) addresses from the table in step 1 to:
+   * VLANs 100, 110, 130, 140 in East-Core Switch
+
+Useful Commands:
+```
+(config)ip routing (turns on routing on multilayer switches)
+(config)interface vlan 100 (brings you into vlan interface config mode)
+(config-if)ip address 10.25.100.1 255.255.255.0 (set the ip address of 10.25.100.1 for vlan 100 on a routing switch)
+NOTE: This only needs to be set on the router-switch acting as the gateway for the vlan
+```
+
