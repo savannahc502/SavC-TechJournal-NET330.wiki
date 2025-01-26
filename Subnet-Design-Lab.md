@@ -75,7 +75,8 @@ east-esw-02 (config-if-range)# exit
 
 ### VLAN End Device Configurations
 
-Goals:
+To Do:
 * Assign FacStaff PC's IP's from VLAN 100 (make sure netmask and gateway are correct)
 * Assign Student PC's IP's from VLAN 110
 * Assign Lab PC's appropriate IP's
+* Connect devices with Copper to appropriate ports
