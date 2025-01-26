@@ -174,3 +174,23 @@ east-csw-01 (config)#interface vlan 140
 east-csw-01 (config-if)#ip address 10.9.12.65 255.255.255.192
 east-csw-01 (config-if)#exit
 ```
+
+Verification: You should now be able to ping between two systems on different VLANs in EAST 
+
+## Enable Routing 
+Configure Gigabit Ethernet 0/1 on _**both East and West core**_ switches as trunk ports for defined vlans
+* Copper "cross-over" connector to connect those trunk ports
+
+```
+east-ew-01>enable
+east-ew-01#configure terminal
+east-ew-01 (config)#interface GigabitEthernet0/1
+east-ew-01 (config-if)#switchport trunk encapsulation dot1q
+east-ew-01 (config-if)#switchport mode trunk
+east-ew-01 (config-if)#switchport trunk allowed vlan add 100
+east-ew-01 (config-if)#switchport trunk allowed vlan add 110
+east-ew-01 (config-if)#switchport trunk allowed vlan add 130
+east-ew-01 (config-if)#switchport trunk allowed vlan add 140
+```
+
+Verification: You should be able to ping between all devices!
