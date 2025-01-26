@@ -122,3 +122,19 @@ east-csw-01 (config-if)#switchport trunk allowed vlan add 140
 
 2. Configure trunk ports for Edge switches
    * Configure FastEthernet 0/1 as trunk port for the appropriate vlans
+
+```
+east-ew-01>enable
+east-ew-01#configure terminal
+east-ew-01 (config)#interface FastEthernet0/1
+east-ew-01 (config-if)#switchportmode trunk
+east-ew-01 (config-if)#switchport trunk allowed vlan add 100
+east-ew-01 (config-if)#switchport trunk allowed vlan add 110
+east-ew-01 (config-if)#switchport trunk allowed vlan add 130
+east-ew-01 (config-if)#switchport trunk allowed vlan add 140
+```
+
+### Connect Edge Switches to Core
+Create Cross-over cable connection between edge switch and core switch trunk ports
+* Verification: You should now be able to ping between two systems on the same VLAN on different switches
+  * Still WILL NOT be able to ping from one VLAN to a completely different VLAN though! 
