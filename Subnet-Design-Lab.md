@@ -198,3 +198,17 @@ Verification: You should be able to ping between all devices!
 ![image](https://github.com/user-attachments/assets/669cfaed-3f15-4b18-bf4c-99e594e0a196)
 
 # Commands Table
+
+| **Task** | **Device** | **Command** |
+|---|---|---|
+| **Enable Privileged EXEC Mode** | Both | `enable` |
+| **Enter Global Configuration Mode** | Both | `configure terminal` or `config t` |
+| **Create VLANs** | Switch | `vlan <vlan-id>`<br>`name <vlan-name>` |
+| **Enter Interface Configuration Mode** | Both | `interface FastEthernet <interface-number>` |
+| **Set Access Port** | Switch | `switchport mode access`<br>`switchport access vlan <vlan-id>` |
+| **Set Trunk Port** | Switch | `switchport mode trunk`<br>`switchport trunk encapsulation dot1q`<br>`switchport trunk allowed vlan add <vlan-id>` |
+| **Configure Interfaces in Ranges** | Switch | `interface range FastEthernet <range>`<br>`switchport mode access`<br>`switchport access vlan <vlan-id>` |
+| **Enable Routing** | Router | `ip routing` |
+| **Set VLAN Interface IP Address** | Switch | `interface vlan <vlan-id>`<br>`ip address <ip-address> <subnet-mask>` |
+| **Exit Configuration Mode** | Both | `exit` |
+| **Add VLAN to Core Switches** | Switch | `vlan <vlan-id>`<br>`name <vlan-name>` |
