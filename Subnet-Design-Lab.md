@@ -194,3 +194,6 @@ east-ew-01 (config-if)#switchport trunk allowed vlan add 140
 ```
 
 Verification: You should be able to ping between all devices!
+
+![image](https://github.com/user-attachments/assets/669cfaed-3f15-4b18-bf4c-99e594e0a196)
+
