@@ -154,3 +154,23 @@ Useful Commands:
 NOTE: This only needs to be set on the router-switch acting as the gateway for the vlan
 ```
 
+```
+east-csw-01>enable
+east-csw-01#configure terminal
+east-csw-01 (config)#ip routing
+east-csw-01 (config)#interface vlan 100
+east-csw-01 (config-if)#ip address 10.9.11.1 255.255.255.0
+east-csw-01 (config-if)#exit
+
+east-csw-01 (config)#interface vlan 110 
+east-csw-01 (config-if)#ip address 10.9.8.1 255.255.254.0
+east-csw-01 (config-if)#exit
+
+east-csw-01 (config)#interface vlan 130 
+east-csw-01 (config-if)#ip address 10.9.12.1 255.255.255.192
+east-csw-01 (config-if)#exit
+
+east-csw-01 (config)#interface vlan 140
+east-csw-01 (config-if)#ip address 10.9.12.65 255.255.255.192
+east-csw-01 (config-if)#exit
+```
