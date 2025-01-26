@@ -90,3 +90,9 @@ Verification that Step 1 is complete:
 * Not able to ping different vlans or different switch
 
 ### Configure Trunking
+1. Configure trunk ports for Core switches
+* Add vlans 100, 110, 130, and 140 to the vlan database on Core Switches
+* Configure FastEthernet 0/1 and 0/2 as trunk ports for the appropriate vlans
+
+2. Configure trunk ports for Edge switches
+* Configure FastEthernet 0/1 as trunk port for the appropriate vlans
