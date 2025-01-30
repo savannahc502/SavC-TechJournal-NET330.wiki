@@ -37,3 +37,6 @@ east-csw-01 (config-if)#exit
 Connect your server (F0) to East Core on F0/3. You should be able to ping from your server to the router and other IP's on the network.
 
 ![{170CF005-3978-4070-B851-8D3DDAF9510B}](https://github.com/user-attachments/assets/0e1f56fd-a917-47bb-bf1f-616556b772f8)
+
+***
+# DHCP Server in Packet Tracer Lab
