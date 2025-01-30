@@ -64,3 +64,9 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
      <li><a href="https://github.com/savannahc502/SavC-TechJournal-NET215/wiki/LAB-11.3%3A-VLANS-in-Packet-Tracer">NET215 Previous VLAN Lab</a></li>
    </ul>
 </details>
+
+## Week 3: Enterprise DHCP
+
+[[Simple DHCP Relay Hardware Lab]]
+
+[[DHCP Server in Packet Tracer]]
