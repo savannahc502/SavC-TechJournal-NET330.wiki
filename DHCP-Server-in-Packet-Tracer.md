@@ -22,6 +22,8 @@ east-csw-01 (config-if)#switchport access vlan 2
 Important NOTE: The MGMT VLAN is Vlan 1 - the default vlan on the switch.
 The VLAN 1 interface is disabled (shutdown) by default.  From the VLAN 1 interface config in the CLI, you must issue the following command after you enter the IP address and mask:
 no shutdown
+
+
 6. Connect your server (F0) to East Core on F0/3.
 
 7. You should be able to ping from your server to the router and other IP's on the network.
