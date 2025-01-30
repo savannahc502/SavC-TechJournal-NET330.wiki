@@ -29,15 +29,6 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
 [[Subnet Design Lab]]
 
 <details>
-   <summary>DHCP Notes</summary>
-   <ul>
-     <li><a href="https://github.com/savannahc502/SavC-TechJournal-NET215/wiki/Assignment-10.1%3A-DHCP-Reading-Chapter-9-from-Practical-Packet-Analysis">DHCP Reading Chapter 9 from Practical Packet Analysis</a></li>
-     <li><a href="https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/SYS-255-DHCP-Notes-9-19-23">SYS 255 DHCP Notes 9.19.23</a></li>
-     <li><a href="https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/DHCP-Notes">SYS 255 DHCP Notes 10.9.23</a></li>
-     <li><a href="https://github.com/savannahc502/SavC-TechJournal-NET215/wiki/Week-10-Preview%3A-UDP-and-DHCP">NET215 DHCP Notes</a></li>
-</details>
-
-<details>
    <summary>Helpful Resources</summary>
    <ul>
      <li><a href="https://subnettingpractice.com/vlsm.html">VLSM Calculator</a></li>
@@ -66,6 +57,16 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
 </details>
 
 ## Week 3: Enterprise DHCP
+
+<details>
+   <summary>DHCP Notes</summary>
+   <ul>
+     <li><a href="https://github.com/savannahc502/SavC-TechJournal-NET215/wiki/Assignment-10.1%3A-DHCP-Reading-Chapter-9-from-Practical-Packet-Analysis">DHCP Reading Chapter 9 from Practical Packet Analysis</a></li>
+     <li><a href="https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/SYS-255-DHCP-Notes-9-19-23">SYS 255 DHCP Notes 9.19.23</a></li>
+     <li><a href="https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/DHCP-Notes">SYS 255 DHCP Notes 10.9.23</a></li>
+     <li><a href="https://github.com/savannahc502/SavC-TechJournal-NET215/wiki/Week-10-Preview%3A-UDP-and-DHCP">NET215 DHCP Notes</a></li>
+</details>
+
 
 [[Simple DHCP Relay Hardware Lab]]
 
