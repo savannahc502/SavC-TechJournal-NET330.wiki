@@ -52,7 +52,7 @@ Rename the server from the previous lab to DHCP-01
   - serverPool is the Default Pool and cannot be removed. 
   - I will use this pool for VLAN 1 Management. 
 
-### Creating VLAN Pools
+## Creating VLAN Pools
 VLAN pools allow the DHCP to automatically assign IPs to machines according to their VLAN. 
 
 Create a Pool for each of the FacStaff, Student, Lab1, and Lab2 VLANs
