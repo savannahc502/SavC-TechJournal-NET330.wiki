@@ -40,13 +40,26 @@ Connect your server (F0) to East Core on F0/3. You should be able to ping from y
 
 ***
 # DHCP Server in Packet Tracer Lab
-In the previous lab, the enterprise was setup with static IP addresses. Now, I will set up a DHCP server to assign IPs to the laptops and workstations, 
+In the previous lab, the enterprise was setup with static IP addresses. Now, I will set up a DHCP server to assign IPs to the laptops and workstations. I will need to reference the [subnet table](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/Subnet-Design-Lab#subnetting-table) from the previous lab. 
 
-## Configure the DHCP Server
+## Configure the DHCP Server & ServerPool
 Rename the server from the previous lab to DHCP-01
 
+![image](https://github.com/user-attachments/assets/ef1057df-9bcd-49a7-b6f4-e3fa38614237)
 * Go to the Services tab and enable DHCP
   - Services > DHCP > Service > "On" 
 * Change the Start Address of serverPool to 100 in the last octet 
   - serverPool is the Default Pool and cannot be removed. 
   - I will use this pool for VLAN 1 Management. 
+
+### Creating VLAN Pools
+VLAN pools allow the DHCP to automatically assign IPs to machines according to their VLAN. 
+
+Create a Pool for each of the FacStaff, Student, Lab1, and Lab2 VLANs
+* Default gateway is the router address for that VLAN (e.g. FacStaff, Student...)
+* Leave DNS at 0.0.0.0
+* Start IP address -the first IP that you want to assign (I suggest starting at 20,50, or 100)
+* Subnet Mask for that VLAN- get this correct!
+* Maximum Users - set this close to the requirements in your Subnet Table
+* TFTP leave at 0.0.0.0
+
