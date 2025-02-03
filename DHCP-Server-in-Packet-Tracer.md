@@ -63,3 +63,29 @@ Create a Pool for each of the FacStaff, Student, Lab1, and Lab2 VLANs
 * Maximum Users - set this close to the requirements in your Subnet Table
 * TFTP leave at 0.0.0.0
 
+![image](https://github.com/user-attachments/assets/3cd339ea-d35c-4188-9af2-83d16eadfb8a)
+
+## Test your DHCP Server
+Add a workstation directly to the East-Core-Switch on VLAN 1 using Fa0/4. Using `ipconfig /renew`, the DHCP server should assign the workstation an IP address 
+
+![image](https://github.com/user-attachments/assets/bb20e07a-6cb1-49e1-aaba-698c4709c73a)
+
+## Configure DHCP Relay
+East-Core-Switch is the router for the VLANs. DHCP requests are broadcasts and cannot cross a router without help. To get DHCP broadcasts from the user VLANs (100, 110, 130, 140), the router needs to be told to forward them to the DHCP server. This is done with the "ip helper-address" vlan interface configuration. 
+
+On East-Core-Switch: 
+```
+configure terminal
+interface vlan 100
+ip helper-address 10.9.10.2 
+```
+* IP address of DHCP server
+* Repeat for all USER VLANs
+
+## Configure Clients to use DHCP
+* Go into the configuration on the Admin, Student, and Lab Workstations, Laptops and change the Gateway from static to DHCP
+* The devices should get DHCP addresses
+* All of the systems should be able to ping each other.
+
+
+
