@@ -40,3 +40,13 @@ Connect your server (F0) to East Core on F0/3. You should be able to ping from y
 
 ***
 # DHCP Server in Packet Tracer Lab
+In the previous lab, the enterprise was setup with static IP addresses. Now, I will set up a DHCP server to assign IPs to the laptops and workstations, 
+
+## Configure the DHCP Server
+Rename the server from the previous lab to DHCP-01
+
+* Go to the Services tab and enable DHCP
+  - Services > DHCP > Service > "On" 
+* Change the Start Address of serverPool to 100 in the last octet 
+  - serverPool is the Default Pool and cannot be removed. 
+  - I will use this pool for VLAN 1 Management. 
