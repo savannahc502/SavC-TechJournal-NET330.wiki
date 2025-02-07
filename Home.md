@@ -56,7 +56,7 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
    </ul>
 </details>
 
-## Week 3: Enterprise DHCP
+## Week 3-4: Enterprise DHCP
 
 <details>
    <summary>DHCP Notes</summary>
@@ -71,3 +71,5 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
 [[Simple DHCP Relay Hardware Lab]]
 
 [[DHCP Server in Packet Tracer]]
+
+[[Small Enterprise Lab in Packet Tracer]]
