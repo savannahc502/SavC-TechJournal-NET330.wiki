@@ -68,8 +68,6 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
 </details>
 
 
-[[Simple DHCP Relay Hardware Lab]]
-
 [[DHCP Server in Packet Tracer]]
 
 [[Small Enterprise Lab in Packet Tracer]]
