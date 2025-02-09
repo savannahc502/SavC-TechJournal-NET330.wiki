@@ -13,5 +13,16 @@ Create this network topography in packet tracer:
 | East-Admin | 310 | 192.168.31.0/24 | 192.168.31.1 | 
 | Backbone (future) | 50 | 192.168.50.0/24 | | 
 
-# Small Enterprise Setup in Packet Tracer
+# Setup VLAN Routing
+
+| Command | Step or Command Explanation | 
+| ------- | --------------------------- |
+| `vlan <number>` `name <name>` | Add desired VLAN numbers and names to all switches | 
+| `interface range FastEthernet 0/x-y` `switchport access vlan x` | Assign ethernet ports on the switches to the vlan assignment desired, which depends on what vlan end device will be connected to that swtich port | 
+| | Assign end devices appropriate VLAN IP addresses and gateways |
+| | End Devices should be connected to a Fa/0 port that was programmed to match their VLAN | 
+| `vlan <number>` `name <name>` | Add desired VLAN numbers and names to all MLS | 
+| `interface FastEthernet0/x` `switchport trunk encapsulation dot1q` `switchport mode trunk` `switchport trunk allowed vlan add <number>` | Configure ethernet ports on the MLS to be trunk ports with all VLANs that will be going through it | 
+| `interface FastEthernet0/x` `switchportmode trunk` `switchport trunk allowed vlan add <number>` | Configure one port on each switch to be a trunk port. This will be connected to the MLS | 
+| `ip routing` `interface vlan <number>` `ip address <gateway> <netmask>` | For each VLAN that will be sending traffic through the MLS, add a routing entry to the MLS | 
 
