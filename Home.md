@@ -56,7 +56,7 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
    </ul>
 </details>
 
-## Week 3-4: Enterprise DHCP
+## Week 3-4: VLAN Routing & DHCP
 
 <details>
    <summary>DHCP Notes</summary>
