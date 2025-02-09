@@ -56,8 +56,6 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
 </details>
 
 2.1 [[Subnet Design Lab]]
-> VLAN Routing & MLS Configurations
-
 
 ## Week 3-4: VLAN Routing & DHCP
 
@@ -72,10 +70,8 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
 
 
 3.2 & 3.3 [[DHCP Server in Packet Tracer]]
-> Automatic IP assignments with VLANS
 
 4.1 Alt [[Small Enterprise Lab in Packet Tracer]]
-> VLAN Routing & MLS Configurations
 
 
 ## Week 5: Small Enterprises Hardware vs Packet Tracer
