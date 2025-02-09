@@ -25,4 +25,6 @@ Create this network topography in packet tracer:
 | `interface FastEthernet0/x` `switchport trunk encapsulation dot1q` `switchport mode trunk` `switchport trunk allowed vlan add <number>` | Configure ethernet ports on the MLS to be trunk ports with all VLANs that will be going through it | 
 | `interface FastEthernet0/x` `switchportmode trunk` `switchport trunk allowed vlan add <number>` | Configure one port on each switch to be a trunk port. This will be connected to the MLS | 
 | `ip routing` `interface vlan <number>` `ip address <gateway> <netmask>` | For each VLAN that will be sending traffic through the MLS, add a routing entry to the MLS | 
+| | Connect MLS to Switches using crossover connectors via trunk ports that were just configured |
+| | All VLANs should be able to ping each other |
 
