@@ -6,7 +6,7 @@ Create this network topography in packet tracer:
 | VLAN Name | VLAN # | Net/Mask | Default Gateway |
 | --------- | ------ | -------- | --------------- |
 | West-Clinic | 100 | 192.168.10.0/24 | 192.168.10.1 | 
-| West-Admin | 110 | 192.168.11.0/24 | 192.19.11.1 |
+| West-Admin | 110 | 192.168.11.0/24 | 192.168.11.1 |
 | Central-Clinic | 200 | 192.168.20.0/24 | 192.168.20.1 |
 | Central-Admin | 210 | 192.168.21.0/24 | 192.168.21.1 |
 | East-Clinic | 300 | 192.168.30.0/24 | 192.168.30.1 |
@@ -15,11 +15,14 @@ Create this network topography in packet tracer:
 
 # Small Enterprise Setup in Packet Tracer
 
-## Configure the MLS 
 
 | Command | Reason | 
 | ------- | ------ |
 | `enable` `configure terminal`| get into configuration mode | 
 | `hostname <hostname>` | Chnage the host name of each switch to appropriate name. In this case, West-MLS, Central-MLS, and East-MLS | 
-| `vlan <number>` `name <vlan name>` | Add the vlan numbers for each LAN in the VLAN databases | 
-| 
+| `vlan <number>` `name <vlan name>` | Add the appropriate vlan numbers for each LAN in the VLAN databases of the switches and the MLS. | 
+| `interface range FastEthernet 0/x-y` `switchport access vlan x` | Lets you configure multiple ports at one time. Then defines the vlan for all ports in the range. Assign this on each switch appropriately to connect ed devices.| 
+|  | Assign Lab PC's appropriate IP's and Gateways |
+|  | End Devices should be connected to a Fa/0 port that was programmed to match their VLAN | 
+| `interface FastEthernet0/x` `switchport trunk encapsulation dot1q` `switchport mode trunk` `switchport trunk allowed vlan add <number>` | Configure trunk ports for MLS with the needed VLANS | 
+| `interface FastEthernet0/1` `switchportmode trunk` `switchport trunk allowed vlan add <number>`| Configure trunk ports for Edge switches. Configure FastEthernet 0/1 as trunk port for the appropriate **all** vlans on the switch |
