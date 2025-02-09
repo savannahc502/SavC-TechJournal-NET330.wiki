@@ -3,6 +3,8 @@ Create this network topography in packet tracer:
 
 ![image](https://github.com/user-attachments/assets/7e60f871-d909-43de-beec-a44ddb7f5c7b)
 
+# Networking Table
+
 | VLAN Name | VLAN # | Net/Mask | Default Gateway |
 | --------- | ------ | -------- | --------------- |
 | West-Clinic | 100 | 192.168.10.0/24 | 192.168.10.1 | 
