@@ -26,3 +26,5 @@ Create this network topography in packet tracer:
 |  | End Devices should be connected to a Fa/0 port that was programmed to match their VLAN | 
 | `interface FastEthernet0/x` `switchport trunk encapsulation dot1q` `switchport mode trunk` `switchport trunk allowed vlan add <number>` | Configure trunk ports for MLS with the needed VLANS | 
 | `interface FastEthernet0/1` `switchportmode trunk` `switchport trunk allowed vlan add <number>`| Configure trunk ports for Edge switches. Configure FastEthernet 0/1 as trunk port for the appropriate **all** vlans on the switch |
+| | Create Cross-over cable connection between edge switch and core switch trunk ports |
+| `ip routing` `interface vlan <number>` `ip address <ip of gateway> <netmask>` | Enable routing on each MLS. An entry is needed for each VLAN that wants to communicate with other VLANs | 
