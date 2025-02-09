@@ -30,3 +30,17 @@ Create this network topography in packet tracer:
 | | Connect MLS to Switches using crossover connectors via trunk ports that were just configured |
 | | All VLANs should be able to ping each other |
 
+
+# Packet Tracer Network Result
+
+![image](https://github.com/user-attachments/assets/e75352a0-0f25-4e46-a2cf-170c460e8e86)
+
+# Ping Verification
+
+![image](https://github.com/user-attachments/assets/360bad33-58e5-4ef5-8cb0-1b654dc23758)
+
+![image](https://github.com/user-attachments/assets/50a90246-f0ac-4b7c-ad42-cf6204d4e2da)
+
+![image](https://github.com/user-attachments/assets/8e4636e4-7717-40c5-abdc-0ef090dcf0fe)
+
+
