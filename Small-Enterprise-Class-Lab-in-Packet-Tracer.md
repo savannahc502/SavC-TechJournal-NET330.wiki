@@ -22,3 +22,66 @@ Network: 10.9.0.0/8
 # Design the Network
 
 # Configure the Network
+
+## Configure Hospital Router
+
+Add VLANs to router:
+```
+enable
+configure terminal
+vlan 100
+name Clinic
+
+vlan 200
+name Visitor
+
+vlan 300
+name Office
+
+vlan 400
+name Counseling
+```
+
+Enable Routing:
+```
+enable
+configure terminal
+ip routing
+interface vlan 100
+ip address 10.0.0.1 255.255.254.0
+exit
+
+ip routing
+interface vlan 200
+ip address 10.0.2.1 255.255.254.0
+exit
+
+ip routing
+interface vlan 300
+ip address 10.0.4.1 255.255.254.0
+exit
+
+ip routing
+interface vlan 1
+ip address 10.0.6.1 255.255.255.0
+no shutdown
+exit
+
+ip routing
+interface vlan 400
+ip address 10.0.7.0 255.255.255.0
+exit
+
+```
+
+Configure trunk ports to connect to core switches
+```
+interface range FastEthernet 0/x-y
+switchport trunk encapsulation dot1q
+switchport mode trunk
+switchport trunk allowed vlan add 1
+switchport trunk allowed vlan add 100
+switchport trunk allowed vlan add 200
+switchport trunk allowed vlan add 300
+switchport trunk allowed vlan add 400
+```
