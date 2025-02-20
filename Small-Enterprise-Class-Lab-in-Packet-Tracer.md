@@ -1,7 +1,7 @@
 # Lab Overview
 This lab will require me to design and build a small enterprise network in Packet Tracer for a small healthcare facility. 
 
-# Pre-Lab
+# Pre-Lab: Auto Save
 1. Open Packet Tracer and go to - Options - Preferences - Miscellaneous
 2. Set Auto File Backup Interval to 1 minute
 3. Save your workspace as NET-330-Lab-5-1-name
