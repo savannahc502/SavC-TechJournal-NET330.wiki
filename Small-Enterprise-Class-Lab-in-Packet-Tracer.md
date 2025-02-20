@@ -25,6 +25,23 @@ Network: 10.14.0.0/8
 
 # Design the Network
 
+_****Create Border/Distribution, Core, and Edge boundaries****_: 
+* Use the line feature in Packet Tracer
+* Note: we will be using 1 Distribution area in this lab for simplicity, and the single Distribution Switch/Router is also the Border Router
+
+_**Edge**_: 
+* North Wing switch, South Wing switch, and Counseling Center switch (South Wing)
+* Use 2960's switches
+
+**_Core_**: 
+* North-Core, South-Core, and Data-Center-Core switches
+* Use 2960's switches
+* Add 2 servers to the core - one will be for DNS and one for DHCP
+
+_**Border/Distribution**_: 
+* Hospital Router (Use 3560 Multilayer Switch)
+
+
 # Configure the Network
 
 ## Configure Hospital Router
