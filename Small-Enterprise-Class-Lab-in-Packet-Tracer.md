@@ -299,6 +299,9 @@ ip helper-address 10.14.6.2
 
 * You should now have DHCP working so it should be easy
 * Make sure connecting to the correct ports for the VLAN
+* Go into the configuration of the PCs and change the Gateway and IP Address from static to DHCP
+* All of the systems should be able to ping each other.
+
 
 ### Deliverable: Screenshot of a PC with proper DHCP address (config page in PT)
 
