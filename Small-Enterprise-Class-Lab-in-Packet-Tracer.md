@@ -98,7 +98,7 @@ exit
 
 Configure trunk ports to connect to core switches
 ```
-interface range FastEthernet 0/x-y
+interface range FastEthernet 0/1-3
 switchport trunk encapsulation dot1q
 switchport mode trunk
 switchport trunk allowed vlan add 1
@@ -107,3 +107,44 @@ switchport trunk allowed vlan add 200
 switchport trunk allowed vlan add 300
 switchport trunk allowed vlan add 400
 ```
+
+Save configuration to startup 
+```
+exit
+copy running-config startup-config
+```
+
+## Configure North-_Core_ Switch (can copy to South Later)
+
+Add VLANS
+```
+enable
+configure terminal
+vlan 100
+name Clinic
+
+vlan 200
+name Visitor
+
+vlan 300
+name Office
+
+vlan 400
+name Counseling
+```
+
+Configure trunk ports to connect router and edge switch
+
+```
+enable
+configure terminal
+interface FastEthernet0/1
+switchport mode trunk
+switchport trunk allowed vlan add 100
+switchport trunk allowed vlan add 200
+switchport trunk allowed vlan add 300
+switchport trunk allowed vlan add 1
+switchport trunk allowed vlan add 400
+```
+
+## Configure North Wing _Edge_ Switch (can copy to South later)
