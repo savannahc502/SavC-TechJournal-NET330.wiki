@@ -259,8 +259,10 @@ Rename the server to DHCP-01
   * I will use this pool for VLAN 1 Default/Admin.
 
 >[!WARNING]
-> Since the DHCP server is attached to a switch, it needs a default gateway and server IP address assigned to it. Server IP address from your default VLAN: 10.14.6.2/24
-* Gateway 10.14.6.1/24
+> Since the DHCP server is attached to a switch, it needs a default gateway and server IP address assigned to it. 
+
+>[!NOTE]
+> Server IP address from your default VLAN: 10.14.6.2/24 | Gateway 10.14.6.1/24
 
 DHCP VLAN Pools
 VLAN pools allow the DHCP to automatically assign IPs to machines according to their VLAN.
