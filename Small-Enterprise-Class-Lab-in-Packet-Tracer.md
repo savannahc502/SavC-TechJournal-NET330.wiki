@@ -273,6 +273,9 @@ Create a Pool for each of the VLANS (besides VLAN 1)
 * Maximum Users - set this close to the requirements in your Subnet Table
 * TFTP leave at 0.0.0.0
 
+![image](https://github.com/user-attachments/assets/67f30e3e-8325-4988-855c-c280deb415ca)
+
+
 Helper Address on the Router:
 ```
 configure terminal
@@ -291,3 +294,14 @@ ip helper-address 10.14.6.2
 interface vlan 1
 ip helper-address 10.14.6.2
 ```
+
+## Configure Clients
+
+* You should now have DHCP working so it should be easy
+* Make sure connecting to the correct ports for the VLAN
+
+### Deliverable: Screenshot of a PC with proper DHCP address (config page in PT)
+
+### Deliverable: Screenshot of PC's on different subnets pinging one another
+
+### Deliverable: North PC pinging South PC
