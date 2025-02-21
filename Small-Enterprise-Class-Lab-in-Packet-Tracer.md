@@ -245,10 +245,6 @@ Steps:
 * To get DHCP working - don't forget "Helper"
 
 
-For the DHCP Server:
-* Server an IP address from your defualt VLAN: 10.14.6.2/24
-* Gateway 10.14.6.1/24
-
 On Data Center Core Switch:
 ```
 interface range FastEthernet0/2-4
@@ -261,6 +257,10 @@ Rename the server to DHCP-01
 * Change the Start Address of serverPool to 100 in the last octet
   * serverPool is the Default Pool and cannot be removed.
   * I will use this pool for VLAN 1 Default/Admin.
+
+>[!WARNING}
+> Since the DHCP server is attached to a switch, it needs a default gateway and server IP address assigned to it. Server IP address from your default VLAN: 10.14.6.2/24
+* Gateway 10.14.6.1/24
 
 DHCP VLAN Pools
 VLAN pools allow the DHCP to automatically assign IPs to machines according to their VLAN.
