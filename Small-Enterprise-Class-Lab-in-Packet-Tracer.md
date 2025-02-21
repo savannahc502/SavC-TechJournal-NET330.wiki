@@ -264,6 +264,9 @@ Rename the server to DHCP-01
 >[!NOTE]
 > Server IP address from your default VLAN: 10.14.6.2/24 | Gateway 10.14.6.1/24
 
+>[!WARNING]
+> Make sure that the connection between the Data-Center-Core and the DHCP server is a trunk connection
+
 DHCP VLAN Pools
 VLAN pools allow the DHCP to automatically assign IPs to machines according to their VLAN.
 
