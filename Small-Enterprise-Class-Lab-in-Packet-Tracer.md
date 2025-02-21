@@ -348,7 +348,7 @@ Update DHCP server to assign DNS server to clients:
 
 Verify that clients can resolve server IP's
 
-
+![image](https://github.com/user-attachments/assets/b5286a76-073c-4f46-b626-95bbb36e39ca)
 
 ## Bonus Activities
 1 & 2. Finish South Wing & Configuring Counseling Center Edge Switch and clients
@@ -356,3 +356,5 @@ Verify that clients can resolve server IP's
 ![image](https://github.com/user-attachments/assets/43937e6d-955d-4848-a501-298bce3b4633)
 
 3. Add additional servers to data center (web...) and configure DNS records
+
+![image](https://github.com/user-attachments/assets/ba59cf0e-3028-47cf-9d39-73924176b034)
