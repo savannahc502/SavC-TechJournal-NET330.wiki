@@ -323,15 +323,32 @@ ip helper-address 10.14.6.2
 
 ## Configure DNS
 
-Goals: 
-* Assign appropriate IP address to the DNS server
-* Connect to Data-Center-Core
-* Enable DNS services
-* Create A Records for your two servers:
-  - ns.station-number-word.com (e.g. ns.twelve.com)
-  - dhcp.station-number-word.com (e.g. dhcp.twelve.com)
-* Update DHCP server to assign DNS server to clients
-* Verify that clients can resolve server IP's
+In Configurations of DNS Server:
+* Change Hostname to DNS-01
+* Server IP: 10.14.6.3/24 
+* Gateway: 10.14.6.1/24
+
+On Data Center Core Switch:
+* Setup FastEthernet0/x as a trunk 
+* Connect the DNS Server to that port on the Data Center Core Switch
+
+Go to the Services tab and enable DHCP
+* Services > DNS > DNS Service > "On"
+
+Setup A Records for the DNS and DHCP servers: 
+
+![image](https://github.com/user-attachments/assets/514f9fe4-8104-49cb-9647-9c70d25801cd)
+
+Update DHCP server to assign DNS server to clients: 
+
+![image](https://github.com/user-attachments/assets/2763ced2-62f2-4ad7-9421-daa33764b4fb)
+
+
+### Deliverable
+
+Verify that clients can resolve server IP's
+
+
 
 ## Bonus Activities
 1 & 2. Finish South Wing & Configuring Counseling Center Edge Switch and clients
