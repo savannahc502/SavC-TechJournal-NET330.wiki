@@ -70,28 +70,28 @@ enable
 configure terminal
 ip routing
 interface vlan 100
-ip address 10.0.0.1 255.255.254.0
+ip address 10.14.0.1 255.255.254.0
 exit
 
 ip routing
 interface vlan 200
-ip address 10.0.2.1 255.255.254.0
+ip address 10.14.2.1 255.255.254.0
 exit
 
 ip routing
 interface vlan 300
-ip address 10.0.4.1 255.255.254.0
+ip address 10.14.4.1 255.255.254.0
 exit
 
 ip routing
 interface vlan 1
-ip address 10.0.6.1 255.255.255.0
+ip address 10.14.6.1 255.255.255.0
 no shutdown
 exit
 
 ip routing
 interface vlan 400
-ip address 10.0.7.0 255.255.255.0
+ip address 10.14.7.1 255.255.255.0
 exit
 
 ```
