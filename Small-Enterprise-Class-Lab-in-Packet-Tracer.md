@@ -310,6 +310,32 @@ ip helper-address 10.14.6.2
 
 ### Deliverable: Screenshot of a PC with proper DHCP address (config page in PT)
 
+![image](https://github.com/user-attachments/assets/d67eabe2-b7f8-4e52-b010-450d99463817)
+
 ### Deliverable: Screenshot of PC's on different subnets pinging one another
 
+![image](https://github.com/user-attachments/assets/c4601dfb-0817-46c9-9844-d11ce5dd6a13)
+
+
 ### Deliverable: North PC pinging South PC
+
+![image](https://github.com/user-attachments/assets/f132c879-19bd-4299-8aa2-ea33ecb6442e)
+
+## Configure DNS
+
+Goals: 
+* Assign appropriate IP address to the DNS server
+* Connect to Data-Center-Core
+* Enable DNS services
+* Create A Records for your two servers:
+  - ns.station-number-word.com (e.g. ns.twelve.com)
+  - dhcp.station-number-word.com (e.g. dhcp.twelve.com)
+* Update DHCP server to assign DNS server to clients
+* Verify that clients can resolve server IP's
+
+## Bonus Activities
+1 & 2. Finish South Wing & Configuring Counseling Center Edge Switch and clients
+
+![image](https://github.com/user-attachments/assets/43937e6d-955d-4848-a501-298bce3b4633)
+
+3. Add additional servers to data center (web...) and configure DNS records
