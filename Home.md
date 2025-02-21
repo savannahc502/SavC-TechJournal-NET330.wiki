@@ -74,8 +74,7 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
 [[Small Enterprise Lab in Packet Tracer]] > Lab 4.1 Alt 
 
 
-## Week 5: Small Enterprises Hardware vs Packet Tracer
-
-[[Small Enterprise Lab with Hardware]] > Lab 4.1 
+## Week 5: Small Enterprises Hardware vs Packet Tracer 
 
 [[Small Enterprise Class Lab in Packet Tracer]] > Lab 5.1 
+* Includes VLSM, VLANs, DHCP, and _**DNS**_
