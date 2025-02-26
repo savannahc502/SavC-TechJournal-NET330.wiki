@@ -56,3 +56,29 @@ Router 0:
 ```
 ip route 50.0.0.0 255.0.0.0 20.0.0.2
 ```
+
+From the PC's, test connectivity by pinging the router address of 20.0.0.1 and 30.0.0.1
+
+There is no direct route to 10.0.0.2 from the  30.0.0.0/8 network. So the PCs cannot reach it - test with ping and it should fail.
+
+## Configure Static NAT on Router 1
+
+Define "Inside" and "Outside" on your NAT interfaces:
+```
+interface fastEthernet 0/0
+ip nat inside
+exit
+interface serial 0/0/0
+ip nat outside
+exit
+```
+
+Create the Static Rule:
+```
+ip nat inside source static 10.0.0.2 50.0.0.1
+```
+
+Should now be able to ping the web server using it's NAT address of 50.0.0.1 and open up the web page of 50.0.0.1 on the PC's. 
+
+# Deliverable 
+Screenshot of the PC successfully viewing the page at 50.0.0.1
