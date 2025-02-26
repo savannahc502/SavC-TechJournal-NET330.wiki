@@ -78,3 +78,11 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
 
 [[Small Enterprise Class Lab in Packet Tracer]] > Lab 5.1 
 * Includes VLSM, VLANs, DHCP, and _**DNS**_
+
+## Week 6: NAT
+
+[[NAT Configuration - Static NAT ]] > Lab 6.1
+
+[[NAT Configuration - PAT ]] > Lab 6-2 
+
+[[NAT Champlain Example Lab ]] > Lab 6-3 
