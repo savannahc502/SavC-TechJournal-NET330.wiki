@@ -82,3 +82,5 @@ Should now be able to ping the web server using it's NAT address of 50.0.0.1 and
 
 # Deliverable 
 Screenshot of the PC successfully viewing the page at 50.0.0.1
+
+![image](https://github.com/user-attachments/assets/e62bbb26-b0f9-4e32-9691-969835fbdb45)
