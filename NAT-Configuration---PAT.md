@@ -87,3 +87,4 @@ If PAT is working, you should be able to connect the web service on the server (
 # Deliverable
 To verify PAT, go to R1 and use the `show ip nat translations` command.  It show how TCP ports are used to track connections in the  NAT Table
 
+![image](https://github.com/user-attachments/assets/ab5b3859-0c5a-444d-9098-38fd7118bc0e)
