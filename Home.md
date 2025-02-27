@@ -87,5 +87,7 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
 
 [[NAT Champlain Example Lab ]] > Lab 6-3 
 
-## Week 7: 
+## Week 7: OSPF and Hardware
 [[OSPF Notes]]
+
+## Week 9: BGP
