@@ -90,4 +90,6 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
 ## Week 7: OSPF and Hardware
 [[OSPF Notes]]
 
+[[OSPF PT Lab]] > Lab 8.1
+
 ## Week 9: BGP
