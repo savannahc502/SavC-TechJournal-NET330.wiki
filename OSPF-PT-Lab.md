@@ -19,7 +19,7 @@ First step is to assign IP addresses to the appropriate router interfaces and co
 
 # Configuring OSPF in Packet Tracer
 
-Configure OSPF on all the routers: 
+Configure OSPF on all the routers
 
 Create OSPF instance:
 ```
@@ -31,3 +31,8 @@ Tell it to advertise on Area 0 all its (the router you are on) directly connecte
 network [network_address] [wildcard_mask] area 0
 ```
 
+## Determining the wildcard mask 
+
+![{487D5172-E742-47FD-AF5A-A2D50100FEB6}](https://github.com/user-attachments/assets/338d712a-efcc-4ed6-95bb-0f2d7cf5f46d)
+
+A wildcard mask is a mask of bits that indicates which parts of an IP address are available for examination. Wildcard masks are the inverse of subnet masks. While a subnet mask has contiguous 1s followed by 0s, a wildcard mask has contiguous 0s followed by 1s.
