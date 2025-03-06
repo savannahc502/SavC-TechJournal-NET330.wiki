@@ -13,3 +13,21 @@ The goal of this lab is to configure [OSPF](https://github.com/savannahc502/SavC
 | East | 10.9.20.0 | 255.255.255.0 | 10.9.20.1 | East-Router | 
 | West | 10.9.40.0 | 255.255.255.0 | 10.9.40.1 | West-Router | 
 
+First step is to assign IP addresses to the appropriate router interfaces and computers using the table above. 
+
+![{7E159BDA-D14C-402F-BCCE-B2882EC4C9B4}](https://github.com/user-attachments/assets/2ac42826-175c-4870-a1d3-bb223514fd1d)
+
+# Configuring OSPF in Packet Tracer
+
+Configure OSPF on all the routers: 
+
+Create OSPF instance:
+```
+router ospf [instance_number]  # I will use 1
+```
+
+Tell it to advertise on Area 0 all its (the router you are on) directly connected networks 
+```
+network [network_address] [wildcard_mask] area 0
+```
+
