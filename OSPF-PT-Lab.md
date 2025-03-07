@@ -38,6 +38,36 @@ network [network_address] [wildcard_mask] area 0
 
 A wildcard mask is a mask of bits that indicates which parts of an IP address are available for examination. Wildcard masks are the inverse of subnet masks. While a subnet mask has contiguous 1s followed by 0s, a wildcard mask has contiguous 0s followed by 1s.
 
+## Commands on Each Router for OSPF
+
+```
+# Border Router
+router ospf 1
+network 10.9.1.0 0.0.0.7 area 0
+```
+
+```
+# Data Center Router
+router ospf 1
+network 10.9.1.0 0.0.0.7 area 0
+network 10.9.1.32 0.0.0.3 area 0
+network 10.9.1.20 0.0.0.3 area 0
+```
+
+```
+# West Router
+router ospf 1
+network 10.9.1.32 0.0.0.3 area 0
+network 10.9.40.0 0.0.0.255 area 0
+```
+
+```
+# East Router
+router ospf 1
+network 10.9.1.20 0.0.0.3 area 0
+network 10.9.20.0 0.0.0.255 area 0
+```
+
 # Deliverable Screenshots 
 
 1) Successful ping of East and West PC: 
@@ -55,3 +85,4 @@ A wildcard mask is a mask of bits that indicates which parts of an IP address ar
 4) Output of "sh ip route" on West Router:
 
 ![{ECDDEF2F-9B70-47A3-8E93-B8338BD04C37}](https://github.com/user-attachments/assets/6c7c8509-a235-4b19-97fe-ca0f4ece4958)
+
