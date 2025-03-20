@@ -20,9 +20,9 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
 </details>
 
 
-[[Simple Hardware Lab]] > Lab 1.1
+[[Simple Hardware Lab]] 
 
-[[Packet Tracer Review Lab]] > Lab 1.3
+[[Packet Tracer Review Lab]] 
 
 
 ## Week 2: VLSM and VLAN
@@ -55,7 +55,7 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
    </ul>
 </details>
 
-[[Subnet Design Lab]] > Lab 2.1
+[[Subnet Design Lab]] 
 
 ## Week 3-4: VLAN Routing & DHCP
 
@@ -69,27 +69,31 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
 </details>
 
 
-[[DHCP Server in Packet Tracer]] > Lab 3.2 & 3.3 
+[[DHCP Server in Packet Tracer]] 
 
-[[Small Enterprise Lab in Packet Tracer]] > Lab 4.1 Alt 
+[[Small Enterprise Lab in Packet Tracer]] 
 
 
 ## Week 5: Small Enterprises Hardware vs Packet Tracer 
 
-[[Small Enterprise Class Lab in Packet Tracer]] > Lab 5.1 
+[[Small Enterprise Class Lab in Packet Tracer]]  
 * Includes VLSM, VLANs, DHCP, and _**DNS**_
 
 ## Week 6: NAT
 
-[[NAT Configuration - Static NAT ]] > Lab 6.1
+[[NAT Configuration - Static NAT ]] 
 
-[[NAT Configuration - PAT ]] > Lab 6-2 
+[[NAT Configuration - PAT ]] 
 
-[[NAT Champlain Example Lab ]] > Lab 6-3 
+[[NAT Champlain Example Lab ]] 
 
 ## Week 7: OSPF and Hardware
 [[OSPF Notes]]
 
-[[OSPF PT Lab]] > Lab 8.1
+[[OSPF PT Lab]] 
 
 ## Week 9: BGP
+
+[[Build a Network Challenge]]
+
+[[Build a Network Challenge: Adding BGP]]
