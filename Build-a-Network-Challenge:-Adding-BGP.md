@@ -93,3 +93,5 @@ router bgp 34908
 neighbor 192.168.3.1 remote-as 2054
 network 10.15.6.0 mask 255.255.255.0
 ```
+
+All PCs should be able to communicate with each other! 
