@@ -92,6 +92,8 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
 
 [[OSPF PT Lab]] 
 
+[[OSPF Authentication PT Lab]]
+
 ## Week 9: BGP
 
 [[Build a Network Challenge]]
