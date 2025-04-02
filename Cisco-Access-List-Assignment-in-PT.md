@@ -78,3 +78,44 @@ copy run start
 
 ## Successful Ping Test
 
+![image](https://github.com/user-attachments/assets/27f79d27-5f6a-4127-998d-b2c936baaf2a)
+
+
+# Bonus Activities: Extended Access Lists
+
+## Configure the network to deny all access from the ISP to the File Server (192.168.20.210). Allow access from any other device.
+
+Router 1: 
+```
+enable
+configure t
+
+ip access-list extended FILE-1
+deny ip 200.200.200.0 0.0.0.3 host 192.168.20.210
+permit ip any any
+exit
+interface serial 0/2/0
+ip access-group FILE-1 in
+
+exit
+exit
+copy run start
+```
+
+## Configure only Web access to the Web Server (192.168.20.201)
+
+Router 1: 
+```
+enable
+configure t
+
+ip access-list extended Web-1
+permit tcp any host 192.168.20.201 eq www
+exit
+interface FastEthernet 0/0
+ip access-group Web-1 out
+
+exit
+exit
+copy run start
+```
