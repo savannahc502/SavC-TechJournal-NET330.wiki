@@ -46,6 +46,35 @@ copy run start
 ## Successful Ping Test
 
 ![image](https://github.com/user-attachments/assets/650334de-97a6-44e2-9ebb-283ce01f83e3)
+* Router 3 is now blocking traffic inbound from 192.168.11.0/24
 
 # Configuring an Extended ACL 
+
+![image](https://github.com/user-attachments/assets/7ff0439c-28f2-4312-b1cc-c7354d33cf47)
+
+Goal: Block network 192.168.10.0/24 from reaching the Internet.
+* On Router 2 serial 0/0/0, use an Extended ACL to prevent outbound packets from 192.168.10.0/24 from reaching the ISP address 200.200.200.1 
+* PC1 should not be able to ping 200.200.200.1
+* PC1 should be able to ping everything else
+
+## Extended ACL Commands
+
+On Router 2:
+```
+enable
+configure t
+
+ip access-list extended EXTEND-1
+deny ip 192.168.10.0 0.0.0.255 host 200.200.200.1
+permit ip any any
+exit
+interface serial 0/0/0
+ip access-group EXTEND-1 out
+
+exit
+exit
+copy run start
+```
+
+## Successful Ping Test
 
