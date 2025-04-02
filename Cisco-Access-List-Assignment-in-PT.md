@@ -17,11 +17,11 @@ Notes:
 ![image](https://github.com/user-attachments/assets/2e061248-d6e8-45c6-99ea-62814fae58dd)
 
 Goal: Block the 192.168.11.0/24 network from entering (inbound serial 0/0/0) on Router 3 using a Standard ACL
-
-Notes: 
 * Rr is a typo - should be R2
 * PC3 (192.168.11.10) should not be able to ping PC5 (192.168.30.10
 * PC1 should be able to ping PC5
+
+## Standard ACL Commands
 
 On Router 3: 
 ```
@@ -34,7 +34,18 @@ permit any
 exit
 interface serial 0/0/0
 ip access-group STND-1 in
+
+exit
+exit
+copy run start
 ```
 
 > [!IMPORTANT]  
 > Remember that access-control lists use the [wildcard mask](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/OSPF-PT-Lab#determining-the-wildcard-mask)
+
+## Successful Ping Test
+
+![image](https://github.com/user-attachments/assets/650334de-97a6-44e2-9ebb-283ce01f83e3)
+
+# Configuring an Extended ACL 
+
