@@ -12,4 +12,29 @@ Notes:
 * Skip Step 4 (VTY line)
 * ISP network is 200.200.200.0/24
 
-# 
+# Configuring a Standard ACL 
+
+![image](https://github.com/user-attachments/assets/2e061248-d6e8-45c6-99ea-62814fae58dd)
+
+Goal: Block the 192.168.11.0/24 network from entering (inbound serial 0/0/0) on Router 3 using a Standard ACL
+
+Notes: 
+* Rr is a typo - should be R2
+* PC3 (192.168.11.10) should not be able to ping PC5 (192.168.30.10
+* PC1 should be able to ping PC5
+
+On Router 3: 
+```
+enable
+configure t
+
+ip access-list standard STND-1
+deny 192.168.11.0 0.0.0.255
+permit any
+exit
+interface serial 0/0/0
+ip access-group STND-1 in
+```
+
+> [!IMPORTANT]  
+> Remember that access-control lists use the [wildcard mask](https://github.com/savannahc502/SavC-TechJournal-NET330/wiki/OSPF-PT-Lab#determining-the-wildcard-mask)
