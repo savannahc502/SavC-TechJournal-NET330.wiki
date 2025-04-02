@@ -99,3 +99,7 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
 [[Build a Network Challenge]]
 
 [[Build a Network Challenge: Adding BGP]]
+
+## Week 11: Network Zoning
+
+[[Cisco Access-List Assignment in PT]]
