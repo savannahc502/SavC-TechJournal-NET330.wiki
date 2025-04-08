@@ -65,3 +65,15 @@ Finally, make sure to go to Desktop-IP configuration and click Auto-Config under
 
 # IPv6 Route
 Output from "show ipv6 route" command on all 3 routers 
+
+![image](https://github.com/user-attachments/assets/814e0d53-08a7-4937-b37b-7255a0de6af6)
+
+![image](https://github.com/user-attachments/assets/ff1b5ee3-d34e-4d39-a5e6-3a488d5a9d46)
+
+![image](https://github.com/user-attachments/assets/1b45c452-2bca-4243-8ad2-bdf4a54cb9b1)
+
+
+***
+Successful ping on IPv6 Addresses 
+
+![image](https://github.com/user-attachments/assets/7bd214d4-e8b8-4659-9e30-3268099024d7)
