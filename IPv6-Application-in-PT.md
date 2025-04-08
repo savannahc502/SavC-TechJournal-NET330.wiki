@@ -62,3 +62,6 @@ ipv6 rip process1 enable
 ```
 
 Finally, make sure to go to Desktop-IP configuration and click Auto-Config under IPv6 for both the Champlain & Middlebury Hosts.
+
+# IPv6 Route
+Output from "show ipv6 route" command on all 3 routers 
