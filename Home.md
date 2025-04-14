@@ -104,7 +104,7 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
 
 [[Cisco Access-List Assignment in PT]]
 
-## Week 13: IPv6 
+## Week 12: IPv6 
 
 [[IPv6 Application in PT]]
 
@@ -114,3 +114,6 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
      <li><a href="https://github.com/savannahc502/SavC-TechJournal-NET215/wiki/Week-7-Preview%3A-IPv6">IPv6 Notes</a></li>
    </ul>
 </details>
+
+
+## Week 13: IP Security
