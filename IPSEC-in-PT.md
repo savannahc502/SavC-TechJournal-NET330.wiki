@@ -192,3 +192,15 @@ Both routers:
 interface FastEthernet 0/0
 crypto map VPN-MAP
 ```
+
+# Verification 
+
+Exit config mode and use the command "show crypto ipsec sa" to view whether the SA (security associations) are set up correctly in both directions.
+
+Ping between the Champlain Server and Middlebury Server in both directions to generate some traffic. If VPN is set up correctly, it will work!
+
+"show crypto ipsec sa" should now show some encrypted packets in the stats.
+
+![image](https://github.com/user-attachments/assets/af3f4a90-b921-456b-83e4-79d1af7bcc5a)
+
+
