@@ -203,4 +203,5 @@ Ping between the Champlain Server and Middlebury Server in both directions to ge
 
 ![image](https://github.com/user-attachments/assets/af3f4a90-b921-456b-83e4-79d1af7bcc5a)
 
+![image](https://github.com/user-attachments/assets/1378f673-cc55-4d57-b7ab-1d93b892cac5)
 
