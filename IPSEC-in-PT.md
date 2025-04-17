@@ -106,6 +106,49 @@ no shutdown
 exit
 ```
 
+![image](https://github.com/user-attachments/assets/ca61d0fd-e3ad-4cc8-b76d-cd08e2d7583a)
 
 # IPSEC Configurations
 
+The routers now need configurations to have IPsec enabled. 
+
+## Access-list Definition
+
+From config mode, an access-list is needed to identify traffic that needs to be sent through the tunnel
+
+Champlain Router: 
+```
+access-list 101 permit ip 172.16.84.0 0.0.0.255 192.168.25.0 0.0.0.255
+```
+
+Middlebury Router:
+```
+access-list 101 permit ip 192.168.25.0 0.0.0.255 172.16.84.0 0.0.0.255
+```
+
+## Configure IKE Phase 1 ISAKMP Policy
+
+Remember - ipsec site-to-site VPN's require parameters for 2 tunnels.  This first one is to set up for a secure key exchange - so that session keys can be securely set-up for the bulk data transfer in the second tunnel.
+
+You will configure the crypto ISAKMP policy idenitified with the number "10" and the shared authentication key "NET330" . You will configure the encryption method, key exchange method, and DH method. 
+* Note: The highest DH group currently supported by Packet Tracer is group 5. In a production network, you would configure at least DH 14.
+
+Champlain Router:
+```
+crypto isakmp policy 10
+encryption aes 256
+authentication pre-share
+group 5
+exit
+crypto isakmp key NET330 address 140.230.18.2
+```
+
+Middlebury Router: 
+```
+crypto isakmp policy 10
+encryption aes 256
+authentication pre-share
+group 5
+exit
+crypto isakmp key NET330 address 216.93.144.2
+```
