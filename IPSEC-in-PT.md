@@ -13,11 +13,11 @@ Overview of IPsec:
 * Includes a framework of protocols and algorithms agreed upon by both endpoints.
 
 IPsec Protocols:
-* AH (Authentication Header): Ensures integrity and authentication.
-* ESP (Encapsulating Security Payload): Adds confidentiality to the features of AH.
+* _**AH (Authentication Header):**_ Ensures integrity and authentication.
+* _**ESP (Encapsulating Security Payload):**_ Adds confidentiality to the features of AH.
 * Modes:
-  * Transport: Encrypts only the payload.
-  * Tunnel: Encrypts the entire IP packet.
+  * _**Transport:**_ Encrypts only the payload.
+  * _**Tunnel:**_ Encrypts the entire IP packet.
 
 Security Associations (SA):
 * Defines the parameters for secure communication (algorithms, keys).
