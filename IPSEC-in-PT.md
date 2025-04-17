@@ -46,5 +46,65 @@ The starting packet tracer file appeared as the below:
 
 ![image](https://github.com/user-attachments/assets/5ea46f8e-f1c1-4aab-afdb-171394cc3acc)
 
+# Lab Setup 
+
+Firstly, basic networking connections need to be established. 
+* Assign appropriate IP addresses to all router interfaces and the servers
+* Assign default routes on Champlain and Middlebury Routers to point to VTEL
+* Should be able to ping from Champlain router to Middlebury router on Public ip's.
+* Champlain to Middlebury private ip's should not be able to ping
+
+Champlain Router:
+```
+enable 
+configure t
+
+interface FastEthernet 0/1
+ip address 172.16.84.1 255.255.255.0
+no shutdown
+exit
+
+interface FastEthernet 0/0
+ip address 216.93.144.2 255.255.255.0
+no shutdown
+exit
+
+ip route 0.0.0.0 0.0.0.0 216.93.144.1
+```
+
+Middlebury Router
+```
+enable
+configure t
+
+interface FastEthernet0/0
+ip address 140.230.18.2 255.255.255.0
+no shutdown
+exit
+
+interface FastEthernet0/1
+ip address 192.168.25.1 255.255.255.0
+no shutdown
+exit
+
+ip route 0.0.0.0 0.0.0.0 140.230.18.1
+```
+
+VTEL ISP: 
+```
+enable
+configure t 
+
+interface FastEthernet0/0
+ip address 216.93.144.1 255.255.255.0
+no shutdown
+exit
+
+interface FastEthernet0/1
+ip address 140.230.18.1 255.255.255.0
+no shutdown
+exit
+```
+
 # IPSEC Configurations
 
