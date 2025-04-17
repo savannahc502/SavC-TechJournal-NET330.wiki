@@ -39,3 +39,12 @@ Modern Use:
 * AH is less common.
 * IPsec excels for securing site-to-site VPNs.
 * TLS is better for dynamic services and supports NAT easily, while IPsec requires network configuration.
+
+# Network Diagram
+
+The starting packet tracer file appeared as the below: 
+
+![image](https://github.com/user-attachments/assets/5ea46f8e-f1c1-4aab-afdb-171394cc3acc)
+
+# IPSEC Configurations
+
