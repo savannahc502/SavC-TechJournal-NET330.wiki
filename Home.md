@@ -119,3 +119,7 @@ Welcome to the SavC-TechJournal-NET330 wiki! This chronicles my labs and notes f
 ## Week 13: IP Security
 
 [[IPSEC in PT]]
+
+## Week 14: Load Balancing
+
+[[HP Load Balancing with VMs]]
