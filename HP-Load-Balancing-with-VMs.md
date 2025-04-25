@@ -108,7 +108,7 @@ Logging is important for Load Balancing monitoring and troubleshooting.  We will
 * `sudo systemctl restart rsyslog`
 * `sudo systemctl restart haproxy`
 
-
+![image](https://github.com/user-attachments/assets/a6db8eca-a06f-453f-95dd-d2ac3abf0475)
 
 Do a "tail -f /var/log/haproxy.log" and make connections from your workstation browser to your "frontend". The connections should be logged. Then submit screenshot of haproxy log showing roundrobin connection attempts.
 
