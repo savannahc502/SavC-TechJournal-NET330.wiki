@@ -112,5 +112,77 @@ Logging is important for Load Balancing monitoring and troubleshooting.  We will
 
 Do a "tail -f /var/log/haproxy.log" and make connections from your workstation browser to your "frontend". The connections should be logged. Then submit screenshot of haproxy log showing roundrobin connection attempts.
 
+# Configure Health Checks
+Monitoring services on the backend servers to see if they are still responding can be an important component of server load balancers.  If a service is unresponsive, it is useful if the load balancer does not send any packets to that system.
+
+HAProxy monitors systems through Health Checks.  By default, the HAProxy server tests the service on each backend server ever 2 seconds (configurable).  These tests can be simple TCP connections or more detailed checks to see if a certain protocol (e.g. HTTP) is responding or if a particular resource is returned (e.g. words on a web page).
+
+## Enable Health Checks for the Backend Servers
+
+```
+# Edit the haproxy.cfg file
+vi /etc/haproxy/haproxy.cfg
+```
+* In the "backend" section add "check" after the server definitions
+  * `server             www01 10.0.0.31:80 check`
+* Save the file and restart haproxy
+
+## Test Health Check for Down Servers
+
+Run a `tail -f /var/log/haproxy.log`
+* shutdown Server2
+* Wait for a bit and monitor the log
+
+![image](https://github.com/user-attachments/assets/3f6c044d-237f-4dfa-887f-9950453390a0)
+* You should see a "server2 is Down" message
+* Try and connect to the Frontend IP - you should only get Server1 responses
+* Restart Server2 (don't forget dhclient and to restart httpd)
+* You should see "server 2 is Up" message
+
+## Test Health Check for Down Services
+
+Repeat the steps above (B.) but instead of shutting down Server 2 - just stop httpd
+
+![image](https://github.com/user-attachments/assets/b2a62996-f429-45eb-bfdc-99f4b4db679b)
+* Submit screenshots of the haproxy.log showing server 2 going down and up again
+
+
 # Additional HAProxy Configurations
 
+Many backend servers do not use standard ports so change the web server Apache listening ports on server1 and server2 from 80 to 8008
+
+    Hint: /etc/httpd/conf/httpd.conf 
+    Update HAproxy for the changed ports
+    Frontend connection should still be port 80
+    Update the firewall on the web server(s) to allow port 8008 (firewall-cmd command)
+    Submit: screenshots of:
+        server listening on port 8008 (can browse directly to server using [http://ip_of_server:8008 ](http://ip_of_server:8008/)
+
+           [ Links to an external site.](http://ip_of_server:8008/))
+            HAProxy balancing correctly (browsed to Frontend IP)
+    Update the HTTP Checks to look for specific URL
+        Edit haproxy.cfg
+        Under the "backend web_servers" configuration - add a httpchk option to perform a HEAD request for /index.html
+        HEAD requests will pull down the headers for that URL (not the whole file) so if index.html is not there, it will fail
+        Apache supports Virtual Hosts, so you will also need the "Host:" header
+        Syntax of option httpcheck
+            option httpchk METHOD URL Protocol\r\nHost:any_domain_name
+            METHOD is HTTP Method (HEAD,GET,PUT...)
+            \r\n is for a new line
+            example: option httpchk HEAD /status/check.html HTTP/1.1\r\nHost:slb-lab.com
+        you only need to add this line once.  It defines an option for any server that is being "check"-ed
+            For example, a backend server section might look something like:
+
+server      www01      10.0.0.31:80                     check
+
+server     www02       10.0.0.42:80                    check
+
+option httpchk HEAD /status/check.html HTTP/1.1\r\nHost:slb-lab.com
+
+            Remember - the url has to be a page that exists on your server (/index.html in this lab)
+        When you have the correct line, Restart HAProxy
+        tail -f /var/log/haproxy.log
+        rename /var/www/html/index.html on server 1 or server 2
+        You should see a Layer 7 Down message in HAProxy
+        change back to index.html and HAProxy should mark server as UP
+        Submit: Screenshot of logfile showing Layer 7 Down/Up messages
