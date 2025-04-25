@@ -150,39 +150,38 @@ Repeat the steps above (B.) but instead of shutting down Server 2 - just stop ht
 # Additional HAProxy Configurations
 
 Many backend servers do not use standard ports so change the web server Apache listening ports on server1 and server2 from 80 to 8008
+* Update ports in /etc/httpd/conf/httpd.conf 
+* Update HAproxy for the changed ports
+  * Frontend connection should still be port 80
+* Update the firewall on the web server(s) to allow port 8008 (firewall-cmd command)
 
-    Hint: /etc/httpd/conf/httpd.conf 
-    Update HAproxy for the changed ports
-    Frontend connection should still be port 80
-    Update the firewall on the web server(s) to allow port 8008 (firewall-cmd command)
-    Submit: screenshots of:
-        server listening on port 8008 (can browse directly to server using [http://ip_of_server:8008 ](http://ip_of_server:8008/)
 
-           [ Links to an external site.](http://ip_of_server:8008/))
-            HAProxy balancing correctly (browsed to Frontend IP)
-    Update the HTTP Checks to look for specific URL
-        Edit haproxy.cfg
-        Under the "backend web_servers" configuration - add a httpchk option to perform a HEAD request for /index.html
-        HEAD requests will pull down the headers for that URL (not the whole file) so if index.html is not there, it will fail
-        Apache supports Virtual Hosts, so you will also need the "Host:" header
-        Syntax of option httpcheck
-            option httpchk METHOD URL Protocol\r\nHost:any_domain_name
-            METHOD is HTTP Method (HEAD,GET,PUT...)
-            \r\n is for a new line
-            example: option httpchk HEAD /status/check.html HTTP/1.1\r\nHost:slb-lab.com
-        you only need to add this line once.  It defines an option for any server that is being "check"-ed
-            For example, a backend server section might look something like:
+Screenshots of server listening on port 8008 (can browse directly to server using http://ip_of_server:8008 
 
-server      www01      10.0.0.31:80                     check
+Screenshots of HAProxy balancing correctly (browsed to Frontend IP)
 
-server     www02       10.0.0.42:80                    check
 
-option httpchk HEAD /status/check.html HTTP/1.1\r\nHost:slb-lab.com
+Update the HTTP Checks to look for specific URL
+* Edit haproxy.cfg
+* Under the "backend web_servers" configuration - add a httpchk option to perform a HEAD request for /index.html
+* HEAD requests will pull down the headers for that URL (not the whole file) so if index.html is not there, it will fail
+* Apache supports Virtual Hosts, so you will also need the "Host:" header
+* Syntax of option httpcheck
+  * option httpchk METHOD URL Protocol\r\nHost:any_domain_name
+  * METHOD is HTTP Method (HEAD,GET,PUT...)
+  * \r\n is for a new line
+  * example: option httpchk HEAD /status/check.html HTTP/1.1\r\nHost:slb-lab.com
+* You only need to add this line once.  It defines an option for any server that is being "check"-ed
+  * For example, a backend server section might look something like:
 
-            Remember - the url has to be a page that exists on your server (/index.html in this lab)
-        When you have the correct line, Restart HAProxy
-        tail -f /var/log/haproxy.log
-        rename /var/www/html/index.html on server 1 or server 2
-        You should see a Layer 7 Down message in HAProxy
-        change back to index.html and HAProxy should mark server as UP
-        Submit: Screenshot of logfile showing Layer 7 Down/Up messages
+![image](https://github.com/user-attachments/assets/c2f76554-ca3b-482e-a425-b0c0c7ae1cfe)
+* Remember - the url has to be a page that exists on your server (/index.html in this lab)
+
+When you have the correct line, Restart HAProxy
+* tail -f /var/log/haproxy.log
+* rename /var/www/html/index.html on server 1 or server 2
+* You should see a Layer 7 Down message in HAProxy
+* change back to index.html and HAProxy should mark server as UP
+
+
+Screenshot of logfile showing Layer 7 Down/Up messages
