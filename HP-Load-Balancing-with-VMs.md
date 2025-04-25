@@ -96,10 +96,21 @@ Save your haproxy.cfg file
 
 ## Proof of Configuration 
 
+![image](https://github.com/user-attachments/assets/4130cd53-e626-459f-ac22-b65d99e27764)
+
 Submit screenshots of the Server 1 and Server 2 pages displayed in a browser with the HAProxy IP address
 
 # Enable HAProxy Logging
+Logging is important for Load Balancing monitoring and troubleshooting.  We will configue rsyslog to log HAProxy info to /var/log/haproxy.log
 
+![image](https://github.com/user-attachments/assets/dfbb890b-d55e-432f-95e6-7dbfc5171e78)
+* Configure rsyslog config file /etc/rsyslog.conf  
+* `sudo systemctl restart rsyslog`
+* `sudo systemctl restart haproxy`
+
+
+
+Do a "tail -f /var/log/haproxy.log" and make connections from your workstation browser to your "frontend". The connections should be logged. Then submit screenshot of haproxy log showing roundrobin connection attempts.
 
 # Additional HAProxy Configurations
 
