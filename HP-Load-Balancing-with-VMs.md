@@ -155,11 +155,22 @@ Many backend servers do not use standard ports so change the web server Apache l
   * Frontend connection should still be port 80
 * Update the firewall on the web server(s) to allow port 8008 (firewall-cmd command)
 
+***
+![image](https://github.com/user-attachments/assets/2194ed17-6434-4ed2-baad-d1b232113075)
+
+![image](https://github.com/user-attachments/assets/e9d851bc-d423-4c7e-b291-558fcb9eda9b)
 
 Screenshots of server listening on port 8008 (can browse directly to server using http://ip_of_server:8008 
 
+***
+
+![image](https://github.com/user-attachments/assets/b99f9ad7-e024-4ae5-b821-d68ab34e8111)
+
+![image](https://github.com/user-attachments/assets/8cb08551-7470-4ba9-8333-b68e2a1f0489)
+
 Screenshots of HAProxy balancing correctly (browsed to Frontend IP)
 
+***
 
 Update the HTTP Checks to look for specific URL
 * Edit haproxy.cfg
