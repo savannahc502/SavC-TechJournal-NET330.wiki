@@ -188,6 +188,9 @@ Update the HTTP Checks to look for specific URL
 ![image](https://github.com/user-attachments/assets/c2f76554-ca3b-482e-a425-b0c0c7ae1cfe)
 * Remember - the url has to be a page that exists on your server (/index.html in this lab)
 
+![image](https://github.com/user-attachments/assets/13fe934f-512e-4752-8524-043ac7db89e1)
+
+
 When you have the correct line, Restart HAProxy
 * tail -f /var/log/haproxy.log
 * rename /var/www/html/index.html on server 1 or server 2
