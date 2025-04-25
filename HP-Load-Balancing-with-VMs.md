@@ -39,7 +39,7 @@ sudo bash -c "echo 'This is Server 1' > /var/www/html/index.html"
 sudo bash -c "echo 'This is Server 2' > /var/www/html/index.html"
 
 sudo systemctl start httpd
-sudo systemctl enable sudohttpd
+sudo systemctl enable httpd
 ```
 
 ![image](https://github.com/user-attachments/assets/b171cc02-b1e2-4b22-b5bd-077eadb8f781)
