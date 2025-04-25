@@ -67,7 +67,7 @@ On other vendor's Load Balancers, this is often referred to as the VIP (Virtual 
 In our lab - the IP address of the HAProxy server will be the VIP as it is handling the connections on behalf of the "backend servers"
 
 ```
-edit /etc/haproxy/haproxy.cfg
+nano /etc/haproxy/haproxy.cfg
 ```
 
 Under "#define frontend" we will need to enter the following:
