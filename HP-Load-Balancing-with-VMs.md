@@ -197,5 +197,6 @@ When you have the correct line, Restart HAProxy
 * You should see a Layer 7 Down message in HAProxy
 * change back to index.html and HAProxy should mark server as UP
 
+![image](https://github.com/user-attachments/assets/99810ca3-1988-48b4-82bf-13cce4aee9a0)
 
 Screenshot of logfile showing Layer 7 Down/Up messages
